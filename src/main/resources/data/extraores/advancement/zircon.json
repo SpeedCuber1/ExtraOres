@@ -1,0 +1,33 @@
+{
+  "parent": "extraores:turquoise",
+  "criteria": {
+    "zircon": {
+      "conditions": {
+        "items": [
+          {
+            "items": "extraores:zircon"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
+    "description": {
+      "translate": "extraores.zircon.desc"
+    },
+    "icon": {
+      "id": "extraores:zirconore"
+    },
+    "title": {
+      "translate": "extraores.zircon"
+    }
+  },
+  "requirements": [
+    [
+      "zircon"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

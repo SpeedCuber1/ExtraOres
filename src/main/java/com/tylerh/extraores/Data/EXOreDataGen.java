@@ -1,6 +1,7 @@
 package com.tylerh.extraores.Data;
 
 import com.tylerh.extraores.Data.Advancements.EXOreAdvancementProvider;
+import com.tylerh.extraores.Data.Lang.ExOreLangProvider;
 import com.tylerh.extraores.Data.Loot_Tables.ExOreLootTableProvider;
 import com.tylerh.extraores.Data.Models.ExOreModelProvider;
 import com.tylerh.extraores.Data.Recipes.ExOreRecipeProvider;
@@ -26,12 +27,13 @@ public class EXOreDataGen
         var generator = event.getGenerator();
         var packOutput = generator.getPackOutput();
         var lookupProvider = event.getLookupProvider();
+        generator.addProvider(true,new ExOreLangProvider(packOutput));
         generator.addProvider(true,new ExOreBlockTag(packOutput,lookupProvider));
         generator.addProvider(true,new ExOreItemTag(packOutput,lookupProvider));
-        generator.addProvider(true,new ExOreWorldGenProvider(packOutput,lookupProvider));
-        generator.addProvider(true,new EXOreAdvancementProvider(packOutput,lookupProvider));
-        generator.addProvider(true,new ExOreModelProvider(packOutput));
-        generator.addProvider(true,new ExOreRecipeProvider.Runner(packOutput,lookupProvider));
         generator.addProvider(true,new LootTableProvider(packOutput, Collections.emptySet(), List.of(new LootTableProvider.SubProviderEntry(ExOreLootTableProvider::new, LootContextParamSets.BLOCK)),lookupProvider));
+        generator.addProvider(true,new ExOreRecipeProvider.Runner(packOutput,lookupProvider));
+        generator.addProvider(true,new EXOreAdvancementProvider(packOutput,lookupProvider));
+        generator.addProvider(true,new ExOreWorldGenProvider(packOutput,lookupProvider));
+        generator.addProvider(true,new ExOreModelProvider(packOutput));
     }
 }

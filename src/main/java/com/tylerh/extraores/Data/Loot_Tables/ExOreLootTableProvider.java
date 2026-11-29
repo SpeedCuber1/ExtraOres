@@ -41,7 +41,9 @@ public class ExOreLootTableProvider extends BlockLootSubProvider
         dropSelf(BlockList.blockAdamantine.get());
         dropSelf(BlockList.blockAgate.get());
         dropSelf(BlockList.blockAldourite.get());
+        dropSelf(BlockList.blockAlexandrite.get());
         dropSelf(BlockList.blockAluminum.get());
+        dropSelf(BlockList.blockAmber.get());
         dropSelf(BlockList.blockAmericium.get());
         dropSelf(BlockList.blockAmethyst.get());
         dropSelf(BlockList.blockAmetrine.get());
@@ -55,6 +57,7 @@ public class ExOreLootTableProvider extends BlockLootSubProvider
         dropSelf(BlockList.blockBlackSteel.get());
         dropSelf(BlockList.blockCadmium.get());
         dropSelf(BlockList.blockCarmot.get());
+        dropSelf(BlockList.blockCarnelian.get());
         dropSelf(BlockList.blockCelenegil.get());
         dropSelf(BlockList.blockCeruclase.get());
         dropSelf(BlockList.blockChromium.get());
@@ -69,6 +72,7 @@ public class ExOreLootTableProvider extends BlockLootSubProvider
         dropSelf(BlockList.blockGallium.get());
         dropSelf(BlockList.blockGarnet.get());
         dropSelf(BlockList.blockHaderoth.get());
+        dropSelf(BlockList.blockHeliodor.get());
         dropSelf(BlockList.blockHepatizon.get());
         dropSelf(BlockList.blockIgnatius.get());
         dropSelf(BlockList.blockIndium.get());
@@ -83,11 +87,13 @@ public class ExOreLootTableProvider extends BlockLootSubProvider
         dropSelf(BlockList.blockKyanite.get());
         dropSelf(BlockList.blockLead.get());
         dropSelf(BlockList.blockLemurite.get());
+        dropSelf(BlockList.blockLinarite.get());
         dropSelf(BlockList.blockMalachite.get());
         dropSelf(BlockList.blockManganese.get());
         dropSelf(BlockList.blockMeutoite.get());
         dropSelf(BlockList.blockMidasium.get());
         dropSelf(BlockList.blockMithril.get());
+        dropSelf(BlockList.blockMoissanite.get());
         dropSelf(BlockList.blockMolybdenum.get());
         dropSelf(BlockList.blockNeodymium.get());
         dropSelf(BlockList.blockNeptunium.get());
@@ -108,15 +114,20 @@ public class ExOreLootTableProvider extends BlockLootSubProvider
         dropSelf(BlockList.blockQuartz.get());
         dropSelf(BlockList.blockRhenium.get());
         dropSelf(BlockList.blockRhodium.get());
+        dropSelf(BlockList.blockRhodonite.get());
+        dropSelf(BlockList.blockRubelite.get());
         dropSelf(BlockList.blockRuby.get());
         dropSelf(BlockList.blockRuthenium.get());
         dropSelf(BlockList.blockRubracium.get());
         dropSelf(BlockList.blockSanguinite.get());
         dropSelf(BlockList.blockSapphire.get());
+        dropSelf(BlockList.blockSerpentine.get());
         dropSelf(BlockList.blockShadowIron.get());
         dropSelf(BlockList.blockSilver.get());
+        dropSelf(BlockList.blockSphene.get());
         dropSelf(BlockList.blockSpinel.get());
         dropSelf(BlockList.blockSugilite.get());
+        dropSelf(BlockList.blockTaaffeite.get());
         dropSelf(BlockList.blockTantalum.get());
         dropSelf(BlockList.blockTanzanite.get());
         dropSelf(BlockList.blockTartarite.get());
@@ -137,6 +148,7 @@ public class ExOreLootTableProvider extends BlockLootSubProvider
         dropSelf(BlockList.blockVyroxeres.get());
         dropSelf(BlockList.blockYellorite.get());
         dropSelf(BlockList.blockZinc.get());
+        dropSelf(BlockList.blockZircon.get());
         dropSelf(BlockList.blockZirconium.get());
     }
     private void registerOres()
@@ -145,7 +157,9 @@ public class ExOreLootTableProvider extends BlockLootSubProvider
         add(BlockList.blockOreAdamantine.get(), createFortune(BlockList.blockOreAdamantine.get(), ItemList.itemRawAdamantine.get()));
         add(BlockList.blockOreAgate.get(), createFortune(BlockList.blockOreAgate.get(), ItemList.itemGemAgate.get()));
         add(BlockList.blockOreAldourite.get(), createFortune(BlockList.blockOreAldourite.get(), ItemList.itemRawAldourite.get()));
+        add(BlockList.blockOreAlexandrite.get(),createFortune(BlockList.blockOreAlexandrite.get(),ItemList.itemGemAlexandrite.get()));
         add(BlockList.blockOreAluminum.get(), createFortune(BlockList.blockOreAluminum.get(), ItemList.itemRawAluminum.get()));
+        add(BlockList.blockOreAmber.get(),createFortune(BlockList.blockOreAmber.get(),ItemList.itemGemAmber.get()));
         add(BlockList.blockOreAmericium.get(), createFortune(BlockList.blockOreAmericium.get(), ItemList.itemRawAmericium.get()));
         add(BlockList.blockOreAmethyst.get(), createFortune(BlockList.blockOreAmethyst.get(), ItemList.itemGemAmethyst.get()));
         add(BlockList.blockOreAmetrine.get(), createFortune(BlockList.blockOreAmetrine.get(), ItemList.itemGemAmetrine.get()));
@@ -159,6 +173,7 @@ public class ExOreLootTableProvider extends BlockLootSubProvider
         add(BlockList.blockOreBlackSteel.get(), createFortune(BlockList.blockOreBlackSteel.get(), ItemList.itemRawBlackSteel.get()));
         add(BlockList.blockOreCadmium.get(), createFortune(BlockList.blockOreCadmium.get(), ItemList.itemRawCadmium.get()));
         add(BlockList.blockOreCarmot.get(), createFortune(BlockList.blockOreCarmot.get(), ItemList.itemRawCarmot.get()));
+        add(BlockList.blockOreCarnelian.get(),createFortune(BlockList.blockOreCarnelian.get(),ItemList.itemGemCarnelian.get()));
         add(BlockList.blockOreCelenegil.get(), createFortune(BlockList.blockOreCelenegil.get(), ItemList.itemRawCelenegil.get()));
         add(BlockList.blockOreCeruclase.get(), createFortune(BlockList.blockOreCeruclase.get(), ItemList.itemRawCeruclase.get()));
         add(BlockList.blockOreChromium.get(), createFortune(BlockList.blockOreChromium.get(), ItemList.itemRawChromium.get()));
@@ -173,6 +188,7 @@ public class ExOreLootTableProvider extends BlockLootSubProvider
         add(BlockList.blockOreGallium.get(), createFortune(BlockList.blockOreGallium.get(), ItemList.itemRawGallium.get()));
         add(BlockList.blockOreGarnet.get(), createFortune(BlockList.blockOreGarnet.get(), ItemList.itemGemGarnet.get()));
         add(BlockList.blockOreHaderoth.get(), createFortune(BlockList.blockOreHaderoth.get(), ItemList.itemRawHaderoth.get()));
+        add(BlockList.blockOreHeliodor.get(),createFortune(BlockList.blockOreHeliodor.get(),ItemList.itemGemHeliodor.get()));
         add(BlockList.blockOreHepatizon.get(), createFortune(BlockList.blockOreHepatizon.get(), ItemList.itemRawHepatizon.get()));
         add(BlockList.blockOreIgnatius.get(), createFortune(BlockList.blockOreIgnatius.get(), ItemList.itemRawIgnatius.get()));
         add(BlockList.blockOreIndium.get(), createFortune(BlockList.blockOreIndium.get(), ItemList.itemRawIndium.get()));
@@ -187,11 +203,13 @@ public class ExOreLootTableProvider extends BlockLootSubProvider
         add(BlockList.blockOreKyanite.get(), createFortune(BlockList.blockOreKyanite.get(), ItemList.itemGemKyanite.get()));
         add(BlockList.blockOreLead.get(), createFortune(BlockList.blockOreLead.get(), ItemList.itemRawLead.get()));
         add(BlockList.blockOreLemurite.get(), createFortune(BlockList.blockOreLemurite.get(), ItemList.itemRawLemurite.get()));
+        add(BlockList.blockOreLinarite.get(),createFortune(BlockList.blockOreLinarite.get(),ItemList.itemGemLinarite.get()));
         add(BlockList.blockOreMalachite.get(), createFortune(BlockList.blockOreMalachite.get(), ItemList.itemGemMalachite.get()));
         add(BlockList.blockOreManganese.get(), createFortune(BlockList.blockOreManganese.get(), ItemList.itemRawManganese.get()));
         add(BlockList.blockOreMeutoite.get(), createFortune(BlockList.blockOreMeutoite.get(), ItemList.itemRawMeutoite.get()));
         add(BlockList.blockOreMidasium.get(), createFortune(BlockList.blockOreMidasium.get(), ItemList.itemRawMidasium.get()));
         add(BlockList.blockOreMithril.get(), createFortune(BlockList.blockOreMithril.get(), ItemList.itemRawMithril.get()));
+        add(BlockList.blockOreMoissanite.get(),createFortune(BlockList.blockOreMoissanite.get(),ItemList.itemGemMoissanite.get()));
         add(BlockList.blockOreMolybdenum.get(), createFortune(BlockList.blockOreMolybdenum.get(), ItemList.itemRawMolybdenum.get()));
         add(BlockList.blockOreNeodymium.get(), createFortune(BlockList.blockOreNeodymium.get(), ItemList.itemRawNeodymium.get()));
         add(BlockList.blockOreNeptunium.get(), createFortune(BlockList.blockOreNeptunium.get(), ItemList.itemRawNeptunium.get()));
@@ -212,15 +230,20 @@ public class ExOreLootTableProvider extends BlockLootSubProvider
         add(BlockList.blockOreQuartz.get(), createFortune(BlockList.blockOreQuartz.get(), ItemList.itemGemQuartz.get()));
         add(BlockList.blockOreRhenium.get(), createFortune(BlockList.blockOreRhenium.get(), ItemList.itemRawRhenium.get()));
         add(BlockList.blockOreRhodium.get(), createFortune(BlockList.blockOreRhodium.get(), ItemList.itemRawRhodium.get()));
+        add(BlockList.blockOreRhodonite.get(),createFortune(BlockList.blockOreRhodonite.get(),ItemList.itemGemRhodonite.get()));
+        add(BlockList.blockOreRubelite.get(),createFortune(BlockList.blockOreRubelite.get(),ItemList.itemGemRubelite.get()));
         add(BlockList.blockOreRubracium.get(), createFortune(BlockList.blockOreRubracium.get(), ItemList.itemRawRubracium.get()));
         add(BlockList.blockOreRuby.get(), createFortune(BlockList.blockOreRuby.get(), ItemList.itemGemRuby.get()));
         add(BlockList.blockOreRuthenium.get(), createFortune(BlockList.blockOreRuthenium.get(), ItemList.itemRawRuthenium.get()));
         add(BlockList.blockOreSanguinite.get(), createFortune(BlockList.blockOreSanguinite.get(), ItemList.itemRawSanguinite.get()));
         add(BlockList.blockOreSapphire.get(), createFortune(BlockList.blockOreSapphire.get(), ItemList.itemGemSapphire.get()));
+        add(BlockList.blockOreSerpentine.get(),createFortune(BlockList.blockOreSerpentine.get(),ItemList.itemGemSerpentine.get()));
         add(BlockList.blockOreShadowIron.get(), createFortune(BlockList.blockOreShadowIron.get(), ItemList.itemRawShadowIron.get()));
         add(BlockList.blockOreSilver.get(), createFortune(BlockList.blockOreSilver.get(), ItemList.itemRawSilver.get()));
+        add(BlockList.blockOreSphene.get(),createFortune(BlockList.blockOreSphene.get(),ItemList.itemGemSphene.get()));
         add(BlockList.blockOreSpinel.get(), createFortune(BlockList.blockOreSpinel.get(), ItemList.itemGemSpinel.get()));
         add(BlockList.blockOreSugilite.get(), createFortune(BlockList.blockOreSugilite.get(), ItemList.itemGemSugilite.get()));
+        add(BlockList.blockOreTaaffeite.get(),createFortune(BlockList.blockOreTaaffeite.get(),ItemList.itemGemTaaffeite.get()));
         add(BlockList.blockOreTantalum.get(), createFortune(BlockList.blockOreTantalum.get(), ItemList.itemRawTantalum.get()));
         add(BlockList.blockOreTanzanite.get(), createFortune(BlockList.blockOreTanzanite.get(), ItemList.itemGemTanzanite.get()));
         add(BlockList.blockOreTartarite.get(), createFortune(BlockList.blockOreTartarite.get(), ItemList.itemRawTartarite.get()));
@@ -241,11 +264,14 @@ public class ExOreLootTableProvider extends BlockLootSubProvider
         add(BlockList.blockOreVyroxeres.get(), createFortune(BlockList.blockOreVyroxeres.get(), ItemList.itemRawVyroxeres.get()));
         add(BlockList.blockOreYellorite.get(), createFortune(BlockList.blockOreYellorite.get(), ItemList.itemRawYellorite.get()));
         add(BlockList.blockOreZinc.get(), createFortune(BlockList.blockOreZinc.get(), ItemList.itemRawZinc.get()));
+        add(BlockList.blockOreZircon.get(),createFortune(BlockList.blockOreZircon.get(),ItemList.itemGemZircon.get()));
         add(BlockList.blockOreZirconium.get(), createFortune(BlockList.blockOreZirconium.get(), ItemList.itemRawZirconium.get()));
         //Ore Deepslate
         add(BlockList.blockDeepslateOreAdamantine.get(), createFortune(BlockList.blockDeepslateOreAdamantine.get(), ItemList.itemRawAdamantine.get()));
         add(BlockList.blockDeepslateOreAgate.get(), createFortune(BlockList.blockDeepslateOreAgate.get(), ItemList.itemGemAgate.get()));
+        add(BlockList.blockDeepslateOreAlexandrite.get(),createFortune(BlockList.blockDeepslateOreAlexandrite.get(),ItemList.itemGemAlexandrite.get()));
         add(BlockList.blockDeepslateOreAluminum.get(), createFortune(BlockList.blockDeepslateOreAluminum.get(), ItemList.itemRawAluminum.get()));
+        add(BlockList.blockDeepslateOreAmber.get(),createFortune(BlockList.blockDeepslateOreAmber.get(),ItemList.itemGemAmber.get()));
         add(BlockList.blockDeepslateOreAmericium.get(), createFortune(BlockList.blockDeepslateOreAmericium.get(), ItemList.itemRawAmericium.get()));
         add(BlockList.blockDeepslateOreAmethyst.get(), createFortune(BlockList.blockDeepslateOreAmethyst.get(), ItemList.itemGemAmethyst.get()));
         add(BlockList.blockDeepslateOreAmetrine.get(), createFortune(BlockList.blockDeepslateOreAmetrine.get(), ItemList.itemGemAmetrine.get()));
@@ -259,6 +285,7 @@ public class ExOreLootTableProvider extends BlockLootSubProvider
         add(BlockList.blockDeepslateOreBlackSteel.get(), createFortune(BlockList.blockDeepslateOreBlackSteel.get(), ItemList.itemRawBlackSteel.get()));
         add(BlockList.blockDeepslateOreCadmium.get(), createFortune(BlockList.blockDeepslateOreCadmium.get(), ItemList.itemRawCadmium.get()));
         add(BlockList.blockDeepslateOreCarmot.get(), createFortune(BlockList.blockDeepslateOreCarmot.get(), ItemList.itemRawCarmot.get()));
+        add(BlockList.blockDeepslateOreCarnelian.get(),createFortune(BlockList.blockDeepslateOreCarnelian.get(),ItemList.itemGemCarnelian.get()));
         add(BlockList.blockDeepslateOreCelenegil.get(), createFortune(BlockList.blockDeepslateOreCelenegil.get(), ItemList.itemRawCelenegil.get()));
         add(BlockList.blockDeepslateOreChromium.get(), createFortune(BlockList.blockDeepslateOreChromium.get(), ItemList.itemRawChromium.get()));
         add(BlockList.blockDeepslateOreChrysocolla.get(), createFortune(BlockList.blockDeepslateOreChrysocolla.get(), ItemList.itemGemChrysocolla.get()));
@@ -272,6 +299,7 @@ public class ExOreLootTableProvider extends BlockLootSubProvider
         add(BlockList.blockDeepslateOreGallium.get(), createFortune(BlockList.blockDeepslateOreGallium.get(), ItemList.itemRawGallium.get()));
         add(BlockList.blockDeepslateOreGarnet.get(), createFortune(BlockList.blockDeepslateOreGarnet.get(), ItemList.itemGemGarnet.get()));
         add(BlockList.blockDeepslateOreHaderoth.get(), createFortune(BlockList.blockDeepslateOreHaderoth.get(), ItemList.itemRawHaderoth.get()));
+        add(BlockList.blockDeepslateOreHeliodor.get(),createFortune(BlockList.blockDeepslateOreHeliodor.get(),ItemList.itemGemHeliodor.get()));
         add(BlockList.blockDeepslateOreHepatizon.get(), createFortune(BlockList.blockDeepslateOreHepatizon.get(), ItemList.itemRawHepatizon.get()));
         add(BlockList.blockDeepslateOreIndium.get(), createFortune(BlockList.blockDeepslateOreIndium.get(), ItemList.itemRawIndium.get()));
         add(BlockList.blockDeepslateOreInfuscolium.get(), createFortune(BlockList.blockDeepslateOreInfuscolium.get(), ItemList.itemRawInfuscolium.get()));
@@ -283,10 +311,12 @@ public class ExOreLootTableProvider extends BlockLootSubProvider
         add(BlockList.blockDeepslateOreKryptonite.get(), createFortune(BlockList.blockDeepslateOreKryptonite.get(), ItemList.itemGemKryptonite.get()));
         add(BlockList.blockDeepslateOreKyanite.get(), createFortune(BlockList.blockDeepslateOreKyanite.get(), ItemList.itemGemKyanite.get()));
         add(BlockList.blockDeepslateOreLead.get(), createFortune(BlockList.blockDeepslateOreLead.get(), ItemList.itemRawLead.get()));
+        add(BlockList.blockDeepslateOreLinarite.get(),createFortune(BlockList.blockDeepslateOreLinarite.get(),ItemList.itemGemLinarite.get()));
         add(BlockList.blockDeepslateOreMalachite.get(), createFortune(BlockList.blockDeepslateOreMalachite.get(), ItemList.itemGemMalachite.get()));
         add(BlockList.blockDeepslateOreManganese.get(), createFortune(BlockList.blockDeepslateOreManganese.get(), ItemList.itemRawManganese.get()));
         add(BlockList.blockDeepslateOreMeutoite.get(), createFortune(BlockList.blockDeepslateOreMeutoite.get(), ItemList.itemRawMeutoite.get()));
         add(BlockList.blockDeepslateOreMithril.get(), createFortune(BlockList.blockDeepslateOreMithril.get(), ItemList.itemRawMithril.get()));
+        add(BlockList.blockDeepslateOreMoissanite.get(),createFortune(BlockList.blockDeepslateOreMoissanite.get(),ItemList.itemGemMoissanite.get()));
         add(BlockList.blockDeepslateOreMolybdenum.get(), createFortune(BlockList.blockDeepslateOreMolybdenum.get(), ItemList.itemRawMolybdenum.get()));
         add(BlockList.blockDeepslateOreNeodymium.get(), createFortune(BlockList.blockDeepslateOreNeodymium.get(), ItemList.itemRawNeodymium.get()));
         add(BlockList.blockDeepslateOreNeptunium.get(), createFortune(BlockList.blockDeepslateOreNeptunium.get(), ItemList.itemRawNeptunium.get()));
@@ -307,13 +337,18 @@ public class ExOreLootTableProvider extends BlockLootSubProvider
         add(BlockList.blockDeepslateOreQuartz.get(), createFortune(BlockList.blockDeepslateOreQuartz.get(), ItemList.itemGemQuartz.get()));
         add(BlockList.blockDeepslateOreRhenium.get(), createFortune(BlockList.blockDeepslateOreRhenium.get(), ItemList.itemRawRhenium.get()));
         add(BlockList.blockDeepslateOreRhodium.get(), createFortune(BlockList.blockDeepslateOreRhodium.get(), ItemList.itemRawRhodium.get()));
+        add(BlockList.blockDeepslateOreRhodonite.get(),createFortune(BlockList.blockDeepslateOreRhodonite.get(),ItemList.itemGemRhodonite.get()));
+        add(BlockList.blockDeepslateOreRubelite.get(),createFortune(BlockList.blockDeepslateOreRubelite.get(),ItemList.itemGemRubelite.get()));
         add(BlockList.blockDeepslateOreRubracium.get(), createFortune(BlockList.blockDeepslateOreRubracium.get(), ItemList.itemRawRubracium.get()));
         add(BlockList.blockDeepslateOreRuby.get(), createFortune(BlockList.blockDeepslateOreRuby.get(), ItemList.itemGemRuby.get()));
         add(BlockList.blockDeepslateOreRuthenium.get(), createFortune(BlockList.blockDeepslateOreRuthenium.get(), ItemList.itemRawRuthenium.get()));
         add(BlockList.blockDeepslateOreSapphire.get(), createFortune(BlockList.blockDeepslateOreSapphire.get(), ItemList.itemGemSapphire.get()));
+        add(BlockList.blockDeepslateOreSerpentine.get(),createFortune(BlockList.blockDeepslateOreSerpentine.get(),ItemList.itemGemSerpentine.get()));
         add(BlockList.blockDeepslateOreSilver.get(), createFortune(BlockList.blockDeepslateOreSilver.get(), ItemList.itemRawSilver.get()));
+        add(BlockList.blockDeepslateOreSphene.get(),createFortune(BlockList.blockDeepslateOreSphene.get(),ItemList.itemGemSphene.get()));
         add(BlockList.blockDeepslateOreSpinel.get(), createFortune(BlockList.blockDeepslateOreSpinel.get(), ItemList.itemGemSpinel.get()));
         add(BlockList.blockDeepslateOreSugilite.get(), createFortune(BlockList.blockDeepslateOreSugilite.get(), ItemList.itemGemSugilite.get()));
+        add(BlockList.blockDeepslateOreTaaffeite.get(),createFortune(BlockList.blockDeepslateOreTaaffeite.get(),ItemList.itemGemTaaffeite.get()));
         add(BlockList.blockDeepslateOreTantalum.get(), createFortune(BlockList.blockDeepslateOreTantalum.get(), ItemList.itemRawTantalum.get()));
         add(BlockList.blockDeepslateOreTanzanite.get(), createFortune(BlockList.blockDeepslateOreTanzanite.get(), ItemList.itemGemTanzanite.get()));
         add(BlockList.blockDeepslateOreTartarite.get(), createFortune(BlockList.blockDeepslateOreTartarite.get(), ItemList.itemRawTartarite.get()));
@@ -332,34 +367,47 @@ public class ExOreLootTableProvider extends BlockLootSubProvider
         add(BlockList.blockDeepslateOreVibranium.get(), createFortune(BlockList.blockDeepslateOreVibranium.get(), ItemList.itemRawVibranium.get()));
         add(BlockList.blockDeepslateOreYellorite.get(), createFortune(BlockList.blockDeepslateOreYellorite.get(), ItemList.itemRawYellorite.get()));
         add(BlockList.blockDeepslateOreZinc.get(), createFortune(BlockList.blockDeepslateOreZinc.get(), ItemList.itemRawZinc.get()));
+        add(BlockList.blockDeepslateOreZircon.get(),createFortune(BlockList.blockDeepslateOreZircon.get(),ItemList.itemGemZircon.get()));
         add(BlockList.blockDeepslateOreZirconium.get(), createFortune(BlockList.blockDeepslateOreZirconium.get(), ItemList.itemRawZirconium.get()));
         //Ore End Stone
         add(BlockList.blockEnderOreAgate.get(), createFortune(BlockList.blockEnderOreAgate.get(), ItemList.itemGemAgate.get()));
+        add(BlockList.blockEnderOreAlexandrite.get(),createFortune(BlockList.blockEnderOreAlexandrite.get(),ItemList.itemGemAlexandrite.get()));
+        add(BlockList.blockEnderOreAmber.get(),createFortune(BlockList.blockEnderOreAmber.get(),ItemList.itemGemAmber.get()));
         add(BlockList.blockEnderOreAmethyst.get(), createFortune(BlockList.blockEnderOreAmethyst.get(), ItemList.itemGemAmethyst.get()));
         add(BlockList.blockEnderOreAmetrine.get(), createFortune(BlockList.blockEnderOreAmetrine.get(), ItemList.itemGemAmetrine.get()));
         add(BlockList.blockEnderOreAquamarine.get(), createFortune(BlockList.blockEnderOreAquamarine.get(), ItemList.itemGemAquamarine.get()));
+        add(BlockList.blockEnderOreCarnelian.get(),createFortune(BlockList.blockEnderOreCarnelian.get(),ItemList.itemGemCarnelian.get()));
         add(BlockList.blockEnderOreChrysocolla.get(), createFortune(BlockList.blockEnderOreChrysocolla.get(), ItemList.itemGemChrysocolla.get()));
         add(BlockList.blockEnderOreCitrine.get(), createFortune(BlockList.blockEnderOreCitrine.get(), ItemList.itemGemCitrine.get()));
         add(BlockList.blockEnderOreGarnet.get(), createFortune(BlockList.blockEnderOreGarnet.get(), ItemList.itemGemGarnet.get()));
+        add(BlockList.blockEnderOreHeliodor.get(),createFortune(BlockList.blockEnderOreHeliodor.get(),ItemList.itemGemHeliodor.get()));
         add(BlockList.blockEnderOreIolite.get(), createFortune(BlockList.blockEnderOreIolite.get(), ItemList.itemGemIolite.get()));
         add(BlockList.blockEnderOreJade.get(), createFortune(BlockList.blockEnderOreJade.get(), ItemList.itemGemJade.get()));
         add(BlockList.blockEnderOreJasper.get(), createFortune(BlockList.blockEnderOreJasper.get(), ItemList.itemGemJasper.get()));
         add(BlockList.blockEnderOreKryptonite.get(), createFortune(BlockList.blockEnderOreKryptonite.get(), ItemList.itemGemKryptonite.get()));
         add(BlockList.blockEnderOreKyanite.get(), createFortune(BlockList.blockEnderOreKyanite.get(), ItemList.itemGemKyanite.get()));
+        add(BlockList.blockEnderOreLinarite.get(),createFortune(BlockList.blockEnderOreLinarite.get(),ItemList.itemGemLinarite.get()));
         add(BlockList.blockEnderOreMalachite.get(), createFortune(BlockList.blockEnderOreMalachite.get(), ItemList.itemGemMalachite.get()));
+        add(BlockList.blockEnderOreMoissanite.get(),createFortune(BlockList.blockEnderOreMoissanite.get(),ItemList.itemGemMoissanite.get()));
         add(BlockList.blockEnderOreOnyx.get(), createFortune(BlockList.blockEnderOreOnyx.get(), ItemList.itemGemOnyx.get()));
         add(BlockList.blockEnderOreOpal.get(), createFortune(BlockList.blockEnderOreOpal.get(), ItemList.itemGemOpal.get()));
         add(BlockList.blockEnderOrePeridot.get(), createFortune(BlockList.blockEnderOrePeridot.get(), ItemList.itemGemPeridot.get()));
         add(BlockList.blockEnderOrePhoenixite.get(), createFortune(BlockList.blockEnderOrePhoenixite.get(), ItemList.itemGemPhoenixite.get()));
         add(BlockList.blockEnderOreQuartz.get(), createFortune(BlockList.blockEnderOreQuartz.get(), ItemList.itemGemQuartz.get()));
+        add(BlockList.blockEnderOreRhodonite.get(),createFortune(BlockList.blockEnderOreRhodonite.get(),ItemList.itemGemRhodonite.get()));
+        add(BlockList.blockEnderOreRubelite.get(),createFortune(BlockList.blockEnderOreRubelite.get(),ItemList.itemGemRubelite.get()));
         add(BlockList.blockEnderOreRuby.get(), createFortune(BlockList.blockEnderOreRuby.get(), ItemList.itemGemRuby.get()));
         add(BlockList.blockEnderOreSapphire.get(), createFortune(BlockList.blockEnderOreSapphire.get(), ItemList.itemGemSapphire.get()));
+        add(BlockList.blockEnderOreSerpentine.get(),createFortune(BlockList.blockEnderOreSerpentine.get(),ItemList.itemGemSerpentine.get()));
+        add(BlockList.blockEnderOreSphene.get(),createFortune(BlockList.blockEnderOreSphene.get(),ItemList.itemGemSphene.get()));
         add(BlockList.blockEnderOreSpinel.get(), createFortune(BlockList.blockEnderOreSpinel.get(), ItemList.itemGemSpinel.get()));
         add(BlockList.blockEnderOreSugilite.get(), createFortune(BlockList.blockEnderOreSugilite.get(), ItemList.itemGemSugilite.get()));
+        add(BlockList.blockEnderOreTaaffeite.get(),createFortune(BlockList.blockEnderOreTaaffeite.get(),ItemList.itemGemTaaffeite.get()));
         add(BlockList.blockEnderOreTanzanite.get(), createFortune(BlockList.blockEnderOreTanzanite.get(), ItemList.itemGemTanzanite.get()));
         add(BlockList.blockEnderOreTopaz.get(), createFortune(BlockList.blockEnderOreTopaz.get(), ItemList.itemGemTopaz.get()));
         add(BlockList.blockEnderOreTourmaline.get(), createFortune(BlockList.blockEnderOreTourmaline.get(), ItemList.itemGemTourmaline.get()));
         add(BlockList.blockEnderOreTurquoise.get(), createFortune(BlockList.blockEnderOreTurquoise.get(), ItemList.itemGemTurquoise.get()));
+        add(BlockList.blockEnderOreZircon.get(),createFortune(BlockList.blockEnderOreZircon.get(),ItemList.itemGemZircon.get()));
     }
     protected LootTable.Builder createFortune(Block block, Item item)
     {

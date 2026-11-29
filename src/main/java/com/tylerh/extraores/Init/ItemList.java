@@ -485,7 +485,7 @@ public class ItemList
     public static DeferredItem<Item> itemGemRuby;
     public static DeferredItem<Item> itemGemSapphire;
     public static DeferredItem<Item> itemGemSerpentine;
-    public static DeferredItem<Item> itemGemSpene;
+    public static DeferredItem<Item> itemGemSphene;
     public static DeferredItem<Item> itemGemSpinel;
     public static DeferredItem<Item> itemGemSugilite;
     public static DeferredItem<Item> itemGemTaaffeite;

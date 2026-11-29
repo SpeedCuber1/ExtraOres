@@ -36,11 +36,25 @@ public class InitBlocks
             BlockList.blockOreAldourite = registerBlock("aldouriteore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
             BlockList.blockAldourite = registerBlock("aldouriteblock", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
         }
+        if(ExOresConfig.Alexandrite)
+        {
+            BlockList.blockOreAlexandrite = registerBlock("alexandriteore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
+            BlockList.blockAlexandrite = registerBlock("alexandriteblock", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
+            BlockList.blockDeepslateOreAlexandrite = registerBlock("deepslatealexandriteore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F).sound(SoundType.DEEPSLATE)));
+            BlockList.blockEnderOreAlexandrite = registerBlock("enderalexandriteore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
+        }
         if(ExOresConfig.Aluminum)
         {
             BlockList.blockOreAluminum = registerBlock("aluminumore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
             BlockList.blockAluminum = registerBlock("aluminumblock", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
             BlockList.blockDeepslateOreAluminum = registerBlock("deepslatealuminumore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F).sound(SoundType.DEEPSLATE)));
+        }
+        if(ExOresConfig.Amber)
+        {
+            BlockList.blockOreAmber = registerBlock("amberore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
+            BlockList.blockAmber = registerBlock("amberblock", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
+            BlockList.blockDeepslateOreAmber = registerBlock("deepslateamberore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F).sound(SoundType.DEEPSLATE)));
+            BlockList.blockEnderOreAmber = registerBlock("enderamberore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
         }
         if(ExOresConfig.Americium)
         {
@@ -122,6 +136,13 @@ public class InitBlocks
             BlockList.blockOreCarmot = registerBlock("carmotore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
             BlockList.blockCarmot = registerBlock("carmotblock", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
             BlockList.blockDeepslateOreCarmot = registerBlock("deepslatecarmotore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F).sound(SoundType.DEEPSLATE)));
+        }
+        if(ExOresConfig.Carnelian)
+        {
+            BlockList.blockOreCarnelian = registerBlock("carnelianore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
+            BlockList.blockCarnelian = registerBlock("carnelianblock", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
+            BlockList.blockDeepslateOreCarnelian = registerBlock("deepslatecarnelianore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F).sound(SoundType.DEEPSLATE)));
+            BlockList.blockEnderOreCarnelian = registerBlock("endercarnelianore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
         }
         if(ExOresConfig.Celenegil)
         {
@@ -209,6 +230,13 @@ public class InitBlocks
             BlockList.blockHaderoth = registerBlock("haderothblock", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
             BlockList.blockDeepslateOreHaderoth = registerBlock("deepslatehaderothore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F).sound(SoundType.DEEPSLATE)));
         }
+        if(ExOresConfig.Heliodor)
+        {
+            BlockList.blockOreHeliodor = registerBlock("heliodorore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
+            BlockList.blockHeliodor = registerBlock("heliodorblock", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
+            BlockList.blockDeepslateOreHeliodor = registerBlock("deepslateheliodorore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F).sound(SoundType.DEEPSLATE)));
+            BlockList.blockEnderOreHeliodor = registerBlock("enderheliodorore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
+        }
         if(ExOresConfig.Hepatizon)
         {
             BlockList.blockOreHepatizon = registerBlock("hepatizonore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
@@ -295,6 +323,13 @@ public class InitBlocks
             BlockList.blockOreLemurite = registerBlock("lemuriteore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
             BlockList.blockLemurite = registerBlock("lemuriteblock", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
         }
+        if(ExOresConfig.Linarite)
+        {
+            BlockList.blockOreLinarite = registerBlock("linariteore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
+            BlockList.blockLinarite = registerBlock("linariteblock", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
+            BlockList.blockDeepslateOreLinarite = registerBlock("deepslatelinariteore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F).sound(SoundType.DEEPSLATE)));
+            BlockList.blockEnderOreLinarite = registerBlock("enderlinariteore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
+        }
         if(ExOresConfig.Malachite)
         {
             BlockList.blockOreMalachite = registerBlock("malachiteore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
@@ -324,6 +359,13 @@ public class InitBlocks
             BlockList.blockOreMithril = registerBlock("mithrilore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
             BlockList.blockMithril = registerBlock("mithrilblock", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
             BlockList.blockDeepslateOreMithril = registerBlock("deepslatemithrilore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F).sound(SoundType.DEEPSLATE)));
+        }
+        if(ExOresConfig.Moissanite)
+        {
+            BlockList.blockOreMoissanite = registerBlock("moissaniteore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
+            BlockList.blockMoissanite = registerBlock("moissaniteblock", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
+            BlockList.blockDeepslateOreMoissanite = registerBlock("deepslatemoissaniteore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F).sound(SoundType.DEEPSLATE)));
+            BlockList.blockEnderOreMoissanite = registerBlock("endermoissaniteore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
         }
         if(ExOresConfig.Molybdenum)
         {
@@ -450,6 +492,20 @@ public class InitBlocks
             BlockList.blockRhodium = registerBlock("rhodiumblock", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
             BlockList.blockDeepslateOreRhodium = registerBlock("deepslaterhodiumore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F).sound(SoundType.DEEPSLATE)));
         }
+        if(ExOresConfig.Rhodonite)
+        {
+            BlockList.blockOreRhodonite = registerBlock("rhodoniteore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
+            BlockList.blockRhodonite = registerBlock("rhodoniteblock", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
+            BlockList.blockDeepslateOreRhodonite = registerBlock("deepslaterhodoniteore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F).sound(SoundType.DEEPSLATE)));
+            BlockList.blockEnderOreRhodonite = registerBlock("enderrhodoniteore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
+        }
+        if(ExOresConfig.Rubelite)
+        {
+            BlockList.blockOreRubelite = registerBlock("rubeliteore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
+            BlockList.blockRubelite = registerBlock("rubeliteblock", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
+            BlockList.blockDeepslateOreRubelite = registerBlock("deepslaterubeliteore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F).sound(SoundType.DEEPSLATE)));
+            BlockList.blockEnderOreRubelite = registerBlock("enderrubeliteore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
+        }
         if(ExOresConfig.Rubracium)
         {
             BlockList.blockOreRubracium = registerBlock("rubraciumore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
@@ -481,6 +537,13 @@ public class InitBlocks
             BlockList.blockDeepslateOreSapphire = registerBlock("deepslatesapphireore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F).sound(SoundType.DEEPSLATE)));
             BlockList.blockEnderOreSapphire = registerBlock("endersapphireore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
         }
+        if(ExOresConfig.Serpentine)
+        {
+            BlockList.blockOreSerpentine = registerBlock("serpentineore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
+            BlockList.blockSerpentine = registerBlock("serpentineblock", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
+            BlockList.blockDeepslateOreSerpentine = registerBlock("deepslateserpentineore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F).sound(SoundType.DEEPSLATE)));
+            BlockList.blockEnderOreSerpentine = registerBlock("enderserpentineore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
+        }
         if(ExOresConfig.ShadowIron)
         {
             BlockList.blockOreShadowIron = registerBlock("shadowironore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
@@ -491,6 +554,13 @@ public class InitBlocks
             BlockList.blockOreSilver = registerBlock("silverore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
             BlockList.blockSilver = registerBlock("silverblock", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
             BlockList.blockDeepslateOreSilver = registerBlock("deepslatesilverore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F).sound(SoundType.DEEPSLATE)));
+        }
+        if(ExOresConfig.Sphene)
+        {
+            BlockList.blockOreSphene = registerBlock("spheneore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
+            BlockList.blockSphene = registerBlock("spheneblock", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
+            BlockList.blockDeepslateOreSphene = registerBlock("deepslatespheneore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F).sound(SoundType.DEEPSLATE)));
+            BlockList.blockEnderOreSphene = registerBlock("enderspheneore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
         }
         if(ExOresConfig.Spinel)
         {
@@ -505,6 +575,13 @@ public class InitBlocks
             BlockList.blockSugilite = registerBlock("sugiliteblock", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
             BlockList.blockDeepslateOreSugilite = registerBlock("deepslatesugiliteore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F).sound(SoundType.DEEPSLATE)));
             BlockList.blockEnderOreSugilite = registerBlock("endersugiliteore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
+        }
+        if(ExOresConfig.Taaffeite)
+        {
+            BlockList.blockOreTaaffeite = registerBlock("taaffeiteore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
+            BlockList.blockTaaffeite = registerBlock("taaffeiteblock", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
+            BlockList.blockDeepslateOreTaaffeite = registerBlock("deepslatetaaffeiteore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F).sound(SoundType.DEEPSLATE)));
+            BlockList.blockEnderOreTaaffeite = registerBlock("endertaaffeiteore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
         }
         if(ExOresConfig.Tantalum)
         {
@@ -628,6 +705,13 @@ public class InitBlocks
             BlockList.blockZinc = registerBlock("zincblock", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
             BlockList.blockDeepslateOreZinc = registerBlock("deepslatezincore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F).sound(SoundType.DEEPSLATE)));
         }
+        if(ExOresConfig.Zircon)
+        {
+            BlockList.blockOreZircon = registerBlock("zirconore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
+            BlockList.blockZircon = registerBlock("zirconblock", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
+            BlockList.blockDeepslateOreZircon = registerBlock("deepslatezirconore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F).sound(SoundType.DEEPSLATE)));
+            BlockList.blockEnderOreZircon = registerBlock("enderzirconore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
+        }
         if(ExOresConfig.Zirconium)
         {
             BlockList.blockOreZirconium = registerBlock("zirconiumore", properties -> new BlockEXOre(properties.strength(1.5F).explosionResistance(1.5F)));
@@ -659,6 +743,10 @@ public class InitBlocks
             ItemList.itemDirtyDustAldourite = ITEMS.registerItem("aldouritedirtydust", ItemEXOre::new);
             ItemList.itemRawAldourite = ITEMS.registerItem("rawaldourite", ItemEXOre::new);
         }
+        if(ExOresConfig.Alexandrite)
+        {
+            ItemList.itemGemAlexandrite = ITEMS.registerItem("alexandrite", ItemEXOre::new);
+        }
         if(ExOresConfig.Aluminum)
         {
             ItemList.itemIngotAluminum = ITEMS.registerItem("aluminumingot", ItemEXOre::new);
@@ -667,6 +755,10 @@ public class InitBlocks
             ItemList.itemClumpAluminum = ITEMS.registerItem("aluminumclump", ItemEXOre::new);
             ItemList.itemDirtyDustAluminum = ITEMS.registerItem("aluminumdirtydust", ItemEXOre::new);
             ItemList.itemRawAluminum = ITEMS.registerItem("rawaluminum", ItemEXOre::new);
+        }
+        if(ExOresConfig.Amber)
+        {
+            ItemList.itemGemAmber = ITEMS.registerItem("amber", ItemEXOre::new);
         }
         if(ExOresConfig.Americium)
         {
@@ -769,6 +861,10 @@ public class InitBlocks
             ItemList.itemClumpCarmot = ITEMS.registerItem("carmotclump", ItemEXOre::new);
             ItemList.itemDirtyDustCarmot = ITEMS.registerItem("carmotdirtydust", ItemEXOre::new);
             ItemList.itemRawCarmot = ITEMS.registerItem("rawcarmot", ItemEXOre::new);
+        }
+        if(ExOresConfig.Carnelian)
+        {
+            ItemList.itemGemCarnelian = ITEMS.registerItem("carnelian", ItemEXOre::new);
         }
         if(ExOresConfig.Celenegil)
         {
@@ -881,6 +977,10 @@ public class InitBlocks
             ItemList.itemDirtyDustHaderoth = ITEMS.registerItem("haderothdirtydust", ItemEXOre::new);
             ItemList.itemRawHaderoth = ITEMS.registerItem("rawhaderoth", ItemEXOre::new);
         }
+        if(ExOresConfig.Heliodor)
+        {
+            ItemList.itemGemHeliodor = ITEMS.registerItem("heliodor", ItemEXOre::new);
+        }
         if(ExOresConfig.Hepatizon)
         {
             ItemList.itemIngotHepatizon = ITEMS.registerItem("hepatizoningot", ItemEXOre::new);
@@ -982,6 +1082,10 @@ public class InitBlocks
             ItemList.itemDirtyDustLemurite = ITEMS.registerItem("lemuritedirtydust", ItemEXOre::new);
             ItemList.itemRawLemurite = ITEMS.registerItem("rawlemurite", ItemEXOre::new);
         }
+        if(ExOresConfig.Linarite)
+        {
+            ItemList.itemGemLinarite = ITEMS.registerItem("linarite", ItemEXOre::new);
+        }
         if(ExOresConfig.Malachite)
         {
             ItemList.itemGemMalachite = ITEMS.registerItem("malachite", ItemEXOre::new);
@@ -1021,6 +1125,10 @@ public class InitBlocks
             ItemList.itemClumpMithril = ITEMS.registerItem("mithrilclump", ItemEXOre::new);
             ItemList.itemDirtyDustMithril = ITEMS.registerItem("mithrildirtydust", ItemEXOre::new);
             ItemList.itemRawMithril = ITEMS.registerItem("rawmithril", ItemEXOre::new);
+        }
+        if(ExOresConfig.Moissanite)
+        {
+            ItemList.itemGemMoissanite = ITEMS.registerItem("moissanite", ItemEXOre::new);
         }
         if(ExOresConfig.Molybdenum)
         {
@@ -1177,6 +1285,14 @@ public class InitBlocks
             ItemList.itemDirtyDustRhodium = ITEMS.registerItem("rhodiumdirtydust", ItemEXOre::new);
             ItemList.itemRawRhodium = ITEMS.registerItem("rawrhodium", ItemEXOre::new);
         }
+        if(ExOresConfig.Rhodonite)
+        {
+            ItemList.itemGemRhodonite = ITEMS.registerItem("rhodonite", ItemEXOre::new);
+        }
+        if(ExOresConfig.Rubelite)
+        {
+            ItemList.itemGemRubelite = ITEMS.registerItem("rubelite", ItemEXOre::new);
+        }
         if(ExOresConfig.Rubracium)
         {
             ItemList.itemIngotRubracium = ITEMS.registerItem("rubraciumingot", ItemEXOre::new);
@@ -1212,6 +1328,10 @@ public class InitBlocks
         {
             ItemList.itemGemSapphire = ITEMS.registerItem("sapphire", ItemEXOre::new);
         }
+        if(ExOresConfig.Serpentine)
+        {
+            ItemList.itemGemSerpentine = ITEMS.registerItem("serpentine", ItemEXOre::new);
+        }
         if(ExOresConfig.ShadowIron)
         {
             ItemList.itemIngotShadowIron = ITEMS.registerItem("shadowironingot", ItemEXOre::new);
@@ -1230,6 +1350,10 @@ public class InitBlocks
             ItemList.itemDirtyDustSilver = ITEMS.registerItem("silverdirtydust", ItemEXOre::new);
             ItemList.itemRawSilver = ITEMS.registerItem("rawsilver", ItemEXOre::new);
         }
+        if(ExOresConfig.Sphene)
+        {
+            ItemList.itemGemSphene = ITEMS.registerItem("sphene", ItemEXOre::new);
+        }
         if(ExOresConfig.Spinel)
         {
             ItemList.itemGemSpinel = ITEMS.registerItem("spinel", ItemEXOre::new);
@@ -1237,6 +1361,10 @@ public class InitBlocks
         if(ExOresConfig.Sugilite)
         {
             ItemList.itemGemSugilite = ITEMS.registerItem("sugilite", ItemEXOre::new);
+        }
+        if(ExOresConfig.Taaffeite)
+        {
+            ItemList.itemGemTaaffeite = ITEMS.registerItem("taaffeite", ItemEXOre::new);
         }
         if(ExOresConfig.Tantalum)
         {
@@ -1397,6 +1525,10 @@ public class InitBlocks
             ItemList.itemClumpZinc = ITEMS.registerItem("zincclump", ItemEXOre::new);
             ItemList.itemDirtyDustZinc = ITEMS.registerItem("zincdirtydust", ItemEXOre::new);
             ItemList.itemRawZinc = ITEMS.registerItem("rawzinc", ItemEXOre::new);
+        }
+        if(ExOresConfig.Zircon)
+        {
+            ItemList.itemGemZircon = ITEMS.registerItem("zircon", ItemEXOre::new);
         }
         if(ExOresConfig.Zirconium)
         {

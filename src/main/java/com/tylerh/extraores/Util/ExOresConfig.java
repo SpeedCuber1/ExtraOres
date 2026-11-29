@@ -321,6 +321,7 @@ public class ExOresConfig
         Sphene = registerSphene.get();
         Spinel = registerSpinel.get();
         Sugilite = registerSugilite.get();
+        Taaffeite = registerTaaffeite.get();
         Tantalum = registerTantalum.get();
         Tanzanite = registerTanzanite.get();
         Tartarite = registerTartarite.get();
