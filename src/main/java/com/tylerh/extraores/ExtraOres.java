@@ -859,30 +859,42 @@ public class ExtraOres
         event.accept(ItemList.itemRawZirconium.get());
         //Gems
         event.accept(ItemList.itemGemAgate.get());
+        event.accept(ItemList.itemGemAlexandrite.get());
+        event.accept(ItemList.itemGemAmber.get());
         event.accept(ItemList.itemGemAmethyst.get());
         event.accept(ItemList.itemGemAmetrine.get());
         event.accept(ItemList.itemGemAquamarine.get());
+        event.accept(ItemList.itemGemCarnelian.get());
         event.accept(ItemList.itemGemChrysocolla.get());
         event.accept(ItemList.itemGemCitrine.get());
         event.accept(ItemList.itemGemGarnet.get());
+        event.accept(ItemList.itemGemHeliodor.get());
         event.accept(ItemList.itemGemIolite.get());
         event.accept(ItemList.itemGemJade.get());
         event.accept(ItemList.itemGemJasper.get());
         event.accept(ItemList.itemGemKryptonite.get());
         event.accept(ItemList.itemGemKyanite.get());
+        event.accept(ItemList.itemGemLinarite.get());
         event.accept(ItemList.itemGemMalachite.get());
+        event.accept(ItemList.itemGemMoissanite.get());
         event.accept(ItemList.itemGemOnyx.get());
         event.accept(ItemList.itemGemOpal.get());
         event.accept(ItemList.itemGemPeridot.get());
         event.accept(ItemList.itemGemPhoenixite.get());
         event.accept(ItemList.itemGemQuartz.get());
+        event.accept(ItemList.itemGemRhodonite.get());
+        event.accept(ItemList.itemGemRubelite.get());
         event.accept(ItemList.itemGemRuby.get());
         event.accept(ItemList.itemGemSapphire.get());
+        event.accept(ItemList.itemGemSerpentine.get());
+        event.accept(ItemList.itemGemSphene.get());
         event.accept(ItemList.itemGemSpinel.get());
         event.accept(ItemList.itemGemSugilite.get());
+        event.accept(ItemList.itemGemTaaffeite.get());
         event.accept(ItemList.itemGemTanzanite.get());
         event.accept(ItemList.itemGemTopaz.get());
         event.accept(ItemList.itemGemTourmaline.get());
         event.accept(ItemList.itemGemTurquoise.get());
+        event.accept(ItemList.itemGemZircon.get());
     }
 }
